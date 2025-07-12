@@ -7,6 +7,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Code, Moon, Sun } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
+import logo from '@/public/CC-Logo.png'; // Adjust the path as necessary
 
 const navItems = [
   { name: 'Home', href: '/' },
@@ -33,9 +35,10 @@ export function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center space-x-2">
-            <Code className="h-8 w-8 text-primary" />
+            <Image className='w-14' src={logo} alt='logo'/>
+            {/* <Code className="h-8 w-8 text-primary" /> */}
             <span className="text-xl font-bold gradient-text">Code Clash</span>
           </Link>
 

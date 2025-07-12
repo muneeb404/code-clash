@@ -1,6 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { Code, Mail, MapPin, Calendar } from 'lucide-react';
+import Image from 'next/image';
+import logo from '@/public/CC-Logo.png'; 
 
 export function Footer() {
   return (
@@ -9,7 +11,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Code className="h-6 w-6 text-primary" />
+              {/* <Code className="h-6 w-6 text-primary" /> */}
+              <Image className='w-8' src={logo} alt='logo'/>
               <span className="text-lg font-bold gradient-text">Code Clash</span>
             </Link>
             <p className="text-sm text-muted-foreground">

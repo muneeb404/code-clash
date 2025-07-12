@@ -60,7 +60,7 @@ const stats = [
 
 export default function About() {
   return (
-    <div className="py-20">
+    <div className="py-20 pt-2">
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
