@@ -23,23 +23,23 @@ import Link from 'next/link';
 const previousSeasons = [
   {
     season: 'Season 1',
-    year: '2022',
+    year: 'Fall 2023',
     projects: 45,
-    highlight: 'First ever Code Clash with amazing response',
+    highlight: 'Kicked off the first Code Clash with great response and participation.',
     image: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600'
   },
   {
     season: 'Season 2',
-    year: '2023',
+    year: 'Spring 2024',
     projects: 78,
-    highlight: 'Introduction of AI/ML category',
+    highlight: 'Massive jump in creativity with cross-platform projects and new tech stacks.',
     image: 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600'
   },
   {
     season: 'Season 3',
-    year: '2024',
+    year: 'Fall 2024',
     projects: 112,
-    highlight: 'Record-breaking participation',
+    highlight: 'Record-breaking participation and energy throughout the event.',
     image: 'https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=600'
   },
 ];
@@ -74,7 +74,7 @@ export default function Home() {
       
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 gradient-bg opacity-20" />
+        <div className="absolute inset-0 gradient-bg opacity-10" />
         <div className="absolute inset-0 tech-grid opacity-20" />
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -105,7 +105,7 @@ export default function Home() {
               <div className="hidden sm:block">•</div>
               <div className="flex items-center space-x-2">
                 <MapPin className="h-5 w-5" />
-                <span>Riphah International College</span>
+                <Link className='underline' href="https://maps.app.goo.gl/begznNZdm5Jkt6Hx9">Venue</Link>
               </div>
             </div>
             
@@ -113,7 +113,7 @@ export default function Home() {
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                Register Now
+                <Link href="/projects">Explore Projects</Link>
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
               <Button size="lg" variant="outline" className="border-blue-400 text-blue-100 hover:bg-blue-400/10">
@@ -218,7 +218,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-900/40 to-blue-800/20 text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -227,15 +227,15 @@ export default function Home() {
             className="space-y-6"
           >
             <h2 className="text-3xl md:text-4xl font-bold">
-              Ready to Join the Competition?
+            Excited for the Competition?
             </h2>
             <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-              Don't miss out on the biggest coding event of the year. Register now and be part of Code Clash Season 4!
+            Get ready to witness the biggest coding event of the semester Code Clash Season 4. Explore projects, connect with talent, and celebrate innovation!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
               <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50">
-                Register Now
-                <Target className="ml-2 h-4 w-4" />
+                <Link href="/projects">See Projects</Link>
+                <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
               <Link href="/about">
                 <Button size="lg" variant="outline" className="border-blue-300 text-blue-100 hover:bg-blue-100/10">

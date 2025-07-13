@@ -39,7 +39,7 @@ export function Navbar() {
           <Link href="/" className="flex items-center space-x-2">
             <Image className='w-14' src={logo} alt='logo'/>
             {/* <Code className="h-8 w-8 text-primary" /> */}
-            <span className="text-xl font-bold gradient-text">Code Clash</span>
+            <span className="text-[1.25rem] font-bold">Code Clash</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -55,24 +55,24 @@ export function Navbar() {
                 {item.name}
               </Link>
             ))}
-            <Button
+            {/* <Button
               variant="ghost"
               size="sm"
               onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
             >
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-            </Button>
+            </Button> */}
           </div>
 
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center space-x-2">
-            <Button
+            {/* <Button
               variant="ghost"
               size="sm"
               onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
             >
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-            </Button>
+            </Button> */}
             <Button
               variant="ghost"
               size="sm"

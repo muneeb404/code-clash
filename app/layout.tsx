@@ -15,6 +15,11 @@ export const metadata: Metadata = {
   authors: [{ name: 'Department of Computer Science' }],
   creator: 'Riphah International College',
   publisher: 'Riphah International College',
+  icons: {
+    icon: '/CC-Logo.png',
+    shortcut: '/CC-Logo.png',
+    apple: '/CC-Logo.png',
+  },
   openGraph: {
     title: 'Code Clash - Season 4 | University Coding Competition',
     description: 'Join Code Clash Season 4 - The ultimate university coding competition. Register now for July 29, 2025!',

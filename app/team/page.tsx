@@ -6,16 +6,17 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Github, Linkedin, Mail, Users, Heart, Code } from 'lucide-react';
+import { ParticleBackground } from '@/components/particle-background';
 
 const teamMembers = [
   {
     id: 1,
-    name: 'Ahmed Hassan',
+    name: 'Syed Moin Hassan Shah',
     role: 'Lead Organizer',
     bio: 'Computer Science student passionate about competitive programming and community building.',
     image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300',
     github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
+    // linkedin: 'https://linkedin.com',
     email: 'ahmed@example.com',
     skills: ['JavaScript', 'React', 'Node.js']
   },
@@ -166,9 +167,10 @@ const teamMembers = [
 
 export default function Team() {
   return (
-    <div className="py-20">
+    <div className="py-20 pt-2">
+      <ParticleBackground/>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <motion.div
@@ -178,7 +180,7 @@ export default function Team() {
             className="text-center space-y-6"
           >
             <div className="flex items-center justify-center space-x-4 mb-6">
-              <Users className="h-12 w-12 text-blue-400" />
+              {/* <Users className="h-12 w-12 text-blue-400" /> */}
               <h1 className="text-4xl md:text-5xl font-bold">
                 Meet Our <span className="gradient-text">Team</span>
               </h1>
@@ -236,42 +238,54 @@ export default function Team() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <Card className="h-full group hover:shadow-lg transition-shadow border-border/50 hover:border-primary/50">
+                <Card className="h-full group hover:shadow-lg transition-shadow border-border/50 hover:border-primary/50 rounded-lg overflow-hidden">
                   <div className="relative">
-                    <div className="aspect-square overflow-hidden">
+                    <div className="aspect-square overflow-hidden rounded-t-lg">
                       <img
                         src={member.image}
                         alt={member.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                       />
                     </div>
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-lg" />
                     <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <div className="flex justify-center space-x-2">
-                        <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
-                          <Github className="h-4 w-4" />
-                        </Button>
-                        <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
-                          <Linkedin className="h-4 w-4" />
-                        </Button>
-                        <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
-                          <Mail className="h-4 w-4" />
-                        </Button>
+                        {member.github && (
+                          <a href={member.github} target="_blank" rel="noopener noreferrer">
+                            <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
+                              <Github className="h-4 w-4" />
+                            </Button>
+                          </a>
+                        )}
+                        {member.linkedin && (
+                          <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
+                            <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
+                              <Linkedin className="h-4 w-4" />
+                            </Button>
+                          </a>
+                        )}
+                        {member.email && (
+                          <a href={`mailto:${member.email}`}>
+                            <Button size="sm" variant="secondary" className="h-8 w-8 p-0">
+                              <Mail className="h-4 w-4" />
+                            </Button>
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
-                  
+
                   <CardContent className="p-6">
                     <div className="text-center space-y-3">
                       <div>
                         <h3 className="text-lg font-semibold">{member.name}</h3>
                         <p className="text-sm text-primary font-medium">{member.role}</p>
                       </div>
-                      
+
                       <p className="text-sm text-muted-foreground line-clamp-2">
                         {member.bio}
                       </p>
-                      
+
                       <div className="flex flex-wrap gap-1 justify-center">
                         {member.skills.slice(0, 3).map((skill) => (
                           <Badge key={skill} variant="secondary" className="text-xs">
@@ -282,6 +296,7 @@ export default function Team() {
                     </div>
                   </CardContent>
                 </Card>
+
               </motion.div>
             ))}
           </div>
@@ -289,7 +304,7 @@ export default function Team() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-card/50">
+      <section className="py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -304,10 +319,10 @@ export default function Team() {
               </h2>
             </div>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              We're always looking for passionate individuals to join our organizing team. 
-              Help us make Code Clash even better!
+            While our current organizing team is complete, we always love seeing passionate energy! 
+            Stay connected — you might be part of the next season’s crew!
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+            {/* <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
               <Button size="lg" className="bg-primary hover:bg-primary/90">
                 <Code className="mr-2 h-4 w-4" />
                 Join Our Team
@@ -316,7 +331,7 @@ export default function Team() {
                 <Mail className="mr-2 h-4 w-4" />
                 Contact Us
               </Button>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </section>

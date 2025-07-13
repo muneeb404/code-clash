@@ -18,6 +18,7 @@ import {
   Building,
   ExternalLink
 } from 'lucide-react';
+import { ParticleBackground } from '@/components/particle-background';
 
 const contactInfo = [
   {
@@ -91,9 +92,10 @@ export default function Contact() {
   };
 
   return (
-    <div className="py-20">
+    <div className="pt-2">
+      <ParticleBackground/>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <motion.div
@@ -103,7 +105,7 @@ export default function Contact() {
             className="text-center space-y-6"
           >
             <div className="flex items-center justify-center space-x-4 mb-6">
-              <MessageCircle className="h-12 w-12 text-blue-400" />
+              {/* <MessageCircle className="h-12 w-12 text-blue-400" /> */}
               <h1 className="text-4xl md:text-5xl font-bold">
                 Get In <span className="gradient-text">Touch</span>
               </h1>
@@ -232,9 +234,10 @@ export default function Contact() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-0">
-                  <div className="aspect-video rounded-lg overflow-hidden">
+                  <div className="aspect-video h-64 w-full mx-auto rounded-lg overflow-hidden">
+                    {/* <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1762.7839555719456!2d74.24617883340488!3d31.47841270157298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190306779ba501%3A0x48ef1c9396c4da3f!2sRiphah%20International%20College%20-%20Thokar%20Campus-II!5e1!3m2!1sen!2s!4v1752445193183!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> */}
                     <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3398.5234567890123!2d74.2234567890123!3d31.5234567890123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDMxJzI0LjUiTiA3NMKwMTMnMjQuNSJF!5e0!3m2!1sen!2spk!4v1234567890123!5m2!1sen!2spk"
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1762.7839555719456!2d74.24617883340488!3d31.47841270157298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190306779ba501%3A0x48ef1c9396c4da3f!2sRiphah%20International%20College%20-%20Thokar%20Campus-II!5e1!3m2!1sen!2s!4v1752445193183!5m2!1sen!2s"
                       width="100%"
                       height="100%"
                       style={{ border: 0 }}
@@ -250,9 +253,6 @@ export default function Contact() {
                         <h4 className="font-semibold">Riphah International College</h4>
                         <p className="text-sm text-muted-foreground">
                           Thokar Campus<br />
-                          G7C9+R84, Sabzazar Block G<br />
-                          Sabzazar Housing Scheme Phase 1 & 2<br />
-                          Lahore, 54000, Pakistan
                         </p>
                       </div>
                     </div>
@@ -323,7 +323,7 @@ export default function Contact() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-900 to-blue-800 text-white">
+      <section className="py-20  bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

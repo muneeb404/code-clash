@@ -13,8 +13,10 @@ import {
   Trophy,
   Calendar,
   TrendingUp,
-  Lightbulb
+  Lightbulb,
+  Cpu
 } from 'lucide-react';
+import { ParticleBackground } from '@/components/particle-background';
 
 const timeline = [
   {
@@ -54,15 +56,16 @@ const timeline = [
 const stats = [
   { icon: Users, label: 'Total Participants', value: '600+' },
   { icon: Code, label: 'Projects Submitted', value: '235+' },
-  { icon: Trophy, label: 'Winners Recognized', value: '45+' },
+  { icon: Cpu, label: 'Tech Stacks', value: '15+' },
   { icon: TrendingUp, label: 'Growth Rate', value: '150%' }
 ];
 
 export default function About() {
   return (
     <div className="py-20 pt-2">
+      <ParticleBackground/>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <motion.div
@@ -254,7 +257,7 @@ export default function About() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-blue-900 to-blue-800 text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

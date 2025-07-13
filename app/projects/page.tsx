@@ -19,15 +19,16 @@ import {
   Gamepad2,
   Palette
 } from 'lucide-react';
+import { ParticleBackground } from '@/components/particle-background';
 
 const categories = [
   { id: 'all', name: 'All Projects', icon: Code },
   { id: 'web', name: 'Web Development', icon: Globe },
   { id: 'mobile', name: 'Mobile Apps', icon: Smartphone },
-  { id: 'ai', name: 'AI/ML', icon: Brain },
-  { id: 'backend', name: 'Backend/API', icon: Database },
   { id: 'game', name: 'Game Development', icon: Gamepad2 },
   { id: 'design', name: 'UI/UX Design', icon: Palette },
+  { id: 'backend', name: 'Database', icon: Database },
+  { id: 'ai', name: 'PF / OOP', icon: Brain },
 ];
 
 const projects = [
@@ -118,9 +119,10 @@ export default function Projects() {
   });
 
   return (
-    <div className="py-20">
+    <div className="py-20 pt-2">
+      <ParticleBackground/>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <motion.div
@@ -240,7 +242,7 @@ export default function Projects() {
                       ))}
                     </div>
                     
-                    <div className="flex gap-3">
+                    {/* <div className="flex gap-3">
                       <Button size="sm" variant="outline" className="flex-1">
                         <Github className="h-4 w-4 mr-2" />
                         Code
@@ -249,7 +251,8 @@ export default function Projects() {
                         <ExternalLink className="h-4 w-4 mr-2" />
                         Live Demo
                       </Button>
-                    </div>
+                    </div> */}
+
                   </CardContent>
                 </Card>
               </motion.div>

@@ -16,6 +16,7 @@ import {
   Trophy,
   Code
 } from 'lucide-react';
+import { ParticleBackground } from '@/components/particle-background';
 
 const mediaItems = [
   {
@@ -160,9 +161,10 @@ export default function Gallery() {
   };
 
   return (
-    <div className="py-20">
+    <div className="py-20 pt-2">
+      <ParticleBackground/>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="absolute inset-0 tech-grid opacity-20" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <motion.div
@@ -172,7 +174,7 @@ export default function Gallery() {
             className="text-center space-y-6"
           >
             <div className="flex items-center justify-center space-x-4 mb-6">
-              <Camera className="h-12 w-12 text-blue-400" />
+              {/* <Camera className="h-12 w-12 text-blue-400" /> */}
               <h1 className="text-4xl md:text-5xl font-bold">
                 Event <span className="gradient-text">Gallery</span>
               </h1>
