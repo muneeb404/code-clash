@@ -156,7 +156,9 @@ export function Footer() {
                     </div>
                     <div>
                       <div className="text-sm lg:text-base font-semibold text-foreground">Venue</div>
-                      <div className="text-xs lg:text-sm text-muted-foreground">Al Karim Marquee, <br /> Sabzazar Block G Sabzazar Housing Scheme Phase 1 & 2 Lahore, 54000</div>
+                      <div className="text-xs lg:text-sm text-muted-foreground">
+                        <a href="https://maps.app.goo.gl/begznNZdm5Jkt6Hx9">Al Karim Marquee, <br /> Sabzazar Block G Sabzazar Housing Scheme Phase 1 & 2 Lahore, 54000</a>
+                      </div>
                       {/* <div className="text-xs lg:text-sm text-muted-foreground">Thokar Campus</div> */}
                     </div>
                   </div>

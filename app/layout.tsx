@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'Code Clash - Season 4 | University Coding Competition',
-  description: 'Join Code Clash Season 4 - The ultimate university coding competition organized by Department of Computer Science, Riphah International College. Register now for July 29, 2025!',
+  description: 'Join Code Clash Season 4 - The ultimate university coding competition organized by Department of Computer Science, Riphah International College. Be Ready for July 29, 2025!',
   keywords: ['Code Clash', 'coding competition', 'university', 'programming', 'Riphah International College', 'computer science'],
   authors: [{ name: 'Department of Computer Science' }],
   creator: 'Riphah International College',
@@ -22,12 +22,12 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Code Clash - Season 4 | University Coding Competition',
-    description: 'Join Code Clash Season 4 - The ultimate university coding competition. Register now for July 29, 2025!',
+    description: 'Join Code Clash Season 4 - The ultimate university coding competition. Be Ready for July 29, 2025!',
     url: 'https://codeclash-season4.vercel.app',
     siteName: 'Code Clash Season 4',
     images: [
       {
-        url: '/og-image.jpg',
+        url: '/CC-Logo.png',
         width: 1200,
         height: 630,
         alt: 'Code Clash Season 4',
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Code Clash - Season 4 | University Coding Competition',
-    description: 'Join Code Clash Season 4 - The ultimate university coding competition. Register now for July 29, 2025!',
-    images: ['/og-image.jpg'],
+    description: 'Join Code Clash Season 4 - The ultimate university coding competition. Be Ready for July 29, 2025!',
+    images: ['/CC-Logo.png'],
   },
   robots: {
     index: true,
@@ -78,9 +78,9 @@ export default function RootLayout({
           </div>
         </ThemeProvider>
         
-        {/* Google Analytics */}
+        {/* Google Analytics Script */}
         <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID`}
+          src="https://www.googletagmanager.com/gtag/js?id=G-1F4H17J9X9"
           strategy="afterInteractive"
         />
         <Script id="google-analytics" strategy="afterInteractive">
@@ -88,7 +88,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){window.dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'GA_MEASUREMENT_ID');
+            gtag('config', 'G-1F4H17J9X9');
           `}
         </Script>
       </body>
