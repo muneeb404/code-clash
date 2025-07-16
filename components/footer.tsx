@@ -62,6 +62,7 @@ export function Footer() {
                       alt="logo"
                       width={32}
                       height={32}
+                      priority
                     />
                   </div>
                   <div>
@@ -211,10 +212,10 @@ export function Footer() {
                 © 2025 Code Clash Season 4. All rights reserved.
               </p>
               <div className="flex space-x-4 text-xs lg:text-sm">
-                <Link href="/privacy" className="text-muted-foreground hover:text-foreground transition-colors">
+                <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
                   Privacy Policy
                 </Link>
-                <Link href="/terms" className="text-muted-foreground hover:text-foreground transition-colors">
+                <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
                   Terms of Service
                 </Link>
               </div>

@@ -118,7 +118,7 @@ export default function Home() {
               </Button>
               <Button size="lg" variant="outline" className="border-blue-400 text-blue-100 hover:bg-blue-400/10">
                 <Play className="mr-2 h-4 w-4" />
-                Watch Highlights
+                <Link href="/gallery">Watch Highlights</Link>
               </Button>
             </div>
           </motion.div>

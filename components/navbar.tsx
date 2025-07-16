@@ -37,7 +37,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center space-x-2">
-            <Image className='w-14' src={logo} alt='logo'/>
+            <Image className='w-14' src={logo} alt='logo' priority/>
             {/* <Code className="h-8 w-8 text-primary" /> */}
             <span className="text-[1.25rem] font-bold">Code Clash</span>
           </Link>

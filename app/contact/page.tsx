@@ -49,25 +49,18 @@ const contactInfo = [
 
 const teamContacts = [
   {
-    name: 'Ahmed Hassan',
-    role: 'Lead Organizer',
-    email: 'ahmed.hassan@example.com',
-    phone: '+92 300 1234567',
-    image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300'
+    name: 'M. Zia Shaukat',
+    role: 'Campus Head',
+    email: 'm.ziashaukat@yahoo.com', // Email not provided
+    // phone: '+923044756144',
+    image: '/CC-Team/ZiaShaukat.jpg'
   },
   {
-    name: 'Fatima Ali',
-    role: 'Technical Coordinator',
-    email: 'fatima.ali@example.com',
-    phone: '+92 300 2345678',
-    image: 'https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300'
-  },
-  {
-    name: 'Usman Khan',
-    role: 'Events Manager',
-    email: 'usman.khan@example.com',
-    phone: '+92 300 3456789',
-    image: 'https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=300'
+    name: 'Syed Moin Shah',
+    role: 'HOD Computer Science',
+    email: 'moinhassan3@gmail.com',
+    phone: '+923044756144',
+    image: '/CC-Team/Moin.jpg'
   }
 ];
 
@@ -278,14 +271,14 @@ export default function Contact() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Meet Our <span className="gradient-text">Organizers</span>
+              Meet Our <span className="gradient-text">Head Organizers</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Get in touch with our team leaders for specific inquiries
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {teamContacts.map((contact, index) => (
               <motion.div
                 key={contact.name}
@@ -307,13 +300,24 @@ export default function Contact() {
                     <div className="space-y-2 text-sm">
                       <div className="flex items-center justify-center space-x-2">
                         <Mail className="h-4 w-4 text-muted-foreground" />
-                        <span className="text-muted-foreground">{contact.email}</span>
+                        <a
+                          href={`mailto:${contact.email}`}
+                          className="text-muted-foreground hover:underline"
+                        >
+                          {contact.email}
+                        </a>
                       </div>
-                      <div className="flex items-center justify-center space-x-2">
+                      {/* <div className="flex items-center justify-center space-x-2">
                         <Phone className="h-4 w-4 text-muted-foreground" />
-                        <span className="text-muted-foreground">{contact.phone}</span>
-                      </div>
+                        <a
+                          href={`tel:${contact.phone}`}
+                          className="text-muted-foreground hover:underline"
+                        >
+                          {contact.phone}
+                        </a>
+                      </div> */}
                     </div>
+
                   </CardContent>
                 </Card>
               </motion.div>
@@ -323,7 +327,7 @@ export default function Contact() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20  bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
+      {/* <section className="py-20  bg-gradient-to-r from-blue-900/30 to-blue-800/10 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -352,7 +356,7 @@ export default function Contact() {
             </div>
           </motion.div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 }

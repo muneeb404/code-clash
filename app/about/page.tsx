@@ -18,40 +18,92 @@ import {
 } from 'lucide-react';
 import { ParticleBackground } from '@/components/particle-background';
 
+// const timeline = [
+//   {
+//     year: '2022',
+//     season: 'Season 1',
+//     projects: 45,
+//     participants: 120,
+//     highlight: 'Inaugural season with focus on web development',
+//     achievements: ['First Code Clash launch', 'Partnership with tech companies', 'Student mentorship program']
+//   },
+//   {
+//     year: '2023',
+//     season: 'Season 2',
+//     projects: 78,
+//     participants: 200,
+//     highlight: 'Introduction of AI/ML and mobile app categories',
+//     achievements: ['AI/ML category added', 'Industry expert judging panel', 'Increased prize pool']
+//   },
+//   {
+//     year: '2024',
+//     season: 'Season 3',
+//     projects: 112,
+//     participants: 300,
+//     highlight: 'Record-breaking participation with international recognition',
+//     achievements: ['International participation', 'Live streaming event', 'Alumni network expansion']
+//   },
+//   {
+//     year: '2025',
+//     season: 'Season 4',
+//     projects: 'TBD',
+//     participants: 'Expected 400+',
+//     highlight: 'Biggest season yet with enhanced virtual participation',
+//     achievements: ['Hybrid event format', 'Enhanced virtual experience', 'New partnership opportunities']
+//   }
+// ];
+
 const timeline = [
   {
-    year: '2022',
+    year: 'Fall 2023',
     season: 'Season 1',
     projects: 45,
     participants: 120,
-    highlight: 'Inaugural season with focus on web development',
-    achievements: ['First Code Clash launch', 'Partnership with tech companies', 'Student mentorship program']
+    highlight: 'The official launch of Code Clash – a humble start with great energy.',
+    achievements: [
+      'First ever Code Clash successfully held',
+      'Focused on web development projects',
+      'Strong student engagement and feedback'
+    ]
   },
   {
-    year: '2023',
+    year: 'Spring 2024',
     season: 'Season 2',
     projects: 78,
     participants: 200,
-    highlight: 'Introduction of AI/ML and mobile app categories',
-    achievements: ['AI/ML category added', 'Industry expert judging panel', 'Increased prize pool']
+    highlight: 'A mind-blowing season that set new benchmarks for creativity and collaboration.',
+    achievements: [
+      'Record-breaking project quality and diversity',
+      'Incredible student response and participation',
+      'Guest talks and workshops elevated the experience'
+    ]
   },
   {
-    year: '2024',
+    year: 'Fall 2024',
     season: 'Season 3',
     projects: 112,
     participants: 300,
-    highlight: 'Record-breaking participation with international recognition',
-    achievements: ['International participation', 'Live streaming event', 'Alumni network expansion']
+    highlight: 'A solid continuation with more participants and better structure.',
+    achievements: [
+      'Highly organized with smooth execution',
+      'Expanded project categories including mobile apps',
+      'Great support from organizing team and faculty'
+    ]
   },
   {
-    year: '2025',
+    year: 'Spring 2025',
     season: 'Season 4',
-    projects: 'TBD',
-    participants: 'Expected 400+',
-    highlight: 'Biggest season yet with enhanced virtual participation',
-    achievements: ['Hybrid event format', 'Enhanced virtual experience', 'New partnership opportunities']
+    projects: '105+',
+    participants: '400+',
+    highlight: 'The most anticipated season – guaranteed to be the best one yet.',
+    achievements: [
+      'Improved event format and user experience',
+      'More outreach across departments',
+      'High energy, bigger team, and solid execution'
+    ]
   }
 ];
+
 
 const stats = [
   { icon: Users, label: 'Total Participants', value: '600+' },
@@ -180,8 +232,8 @@ export default function About() {
       </section>
 
       {/* Timeline */}
-      <section className="py-20 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 bg-background overflow-x-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-hidden">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -196,9 +248,9 @@ export default function About() {
             </p>
           </motion.div>
 
-          <div className="relative">
+          <div className="relative flex flex-col gap-16">
             {/* Timeline line */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-primary to-primary/20" />
+            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-primary to-primary/20 hidden lg:block" />
 
             {timeline.map((item, index) => (
               <motion.div
@@ -206,11 +258,11 @@ export default function About() {
                 initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`relative flex items-center mb-16 ${
-                  index % 2 === 0 ? 'justify-start' : 'justify-end'
-                }`}
+                className={`relative flex items-center lg:mb-16 ${
+                  index % 2 === 0 ? 'lg:justify-start' : 'lg:justify-end'
+                } flex-col lg:flex-row`}
               >
-                <div className={`w-full max-w-md ${index % 2 === 0 ? 'pr-8' : 'pl-8'}`}>
+                <div className={`w-full max-w-md ${index % 2 === 0 ? 'lg:pr-8' : 'lg:pl-8'}`}>
                   <Card className="border-border/50 hover:border-primary/50 transition-colors">
                     <CardContent className="p-6">
                       <div className="flex items-center justify-between mb-4">
@@ -249,7 +301,7 @@ export default function About() {
                 </div>
 
                 {/* Timeline dot */}
-                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-background shadow-lg" />
+                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-background shadow-lg hidden lg:block" />
               </motion.div>
             ))}
           </div>
