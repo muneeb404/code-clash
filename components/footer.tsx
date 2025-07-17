@@ -114,7 +114,7 @@ export function Footer() {
             >
               <h3 className="text-base lg:text-lg font-semibold text-foreground">Navigation</h3>
               <ul className="grid grid-cols-2 md:grid-cols-1 gap-2 lg:gap-3">
-                {["About", "Projects", "Team", "Gallery", "FAQ"].map((item) => (
+                {["About", "Projects", "Team", "Gallery", "FAQs"].map((item) => (
                   <li key={item}>
                     <Link
                       href={`/${item.toLowerCase()}`}

@@ -17,6 +17,7 @@ import {
   Brain,
   Database,
   Gamepad2,
+  CircuitBoard,
   Palette
 } from 'lucide-react';
 import { ParticleBackground } from '@/components/particle-background';
@@ -26,92 +27,245 @@ const categories = [
   { id: 'web', name: 'Web Development', icon: Globe },
   { id: 'mobile', name: 'Mobile Apps', icon: Smartphone },
   { id: 'game', name: 'Game Development', icon: Gamepad2 },
-  { id: 'design', name: 'UI/UX Design', icon: Palette },
-  { id: 'backend', name: 'Database', icon: Database },
-  { id: 'ai', name: 'PF / OOP', icon: Brain },
+  { id: 'dld', name: 'DLD', icon: CircuitBoard },
+  { id: 'ai', name: 'Ai', icon: Brain },
+  { id: 'database', name: 'Database', icon: Database },
+  { id: 'oop', name: 'PF / OOP', icon: Brain },
 ];
 
 const projects = [
+
+  // 🟩 SEASON 1 PROJECTS
   {
-    id: 1,
-    title: 'EcoTracker',
-    description: 'A comprehensive environmental monitoring app that tracks carbon footprint and suggests eco-friendly alternatives.',
-    category: 'mobile',
-    techStack: ['React Native', 'Node.js', 'MongoDB', 'Firebase'],
-    image: 'https://images.pexels.com/photos/1181676/pexels-photo-1181676.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'Green Coders',
-    season: 'Season 3'
-  },
-  {
-    id: 2,
-    title: 'StudyBuddy AI',
-    description: 'An AI-powered study companion that creates personalized learning paths and provides intelligent tutoring.',
-    category: 'ai',
-    techStack: ['Python', 'TensorFlow', 'React', 'FastAPI'],
-    image: 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'AI Innovators',
-    season: 'Season 3'
-  },
-  {
-    id: 3,
-    title: 'CodeCollab',
-    description: 'Real-time collaborative coding platform with integrated video chat and code review features.',
-    category: 'web',
-    techStack: ['Next.js', 'Socket.io', 'PostgreSQL', 'Docker'],
-    image: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'Code Warriors',
-    season: 'Season 3'
-  },
-  {
-    id: 4,
-    title: 'FinanceFlow',
-    description: 'Personal finance management app with budget tracking, expense categorization, and investment insights.',
-    category: 'mobile',
-    techStack: ['Flutter', 'Firebase', 'Node.js', 'Chart.js'],
-    image: 'https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'FinTech Pioneers',
-    season: 'Season 2'
-  },
-  {
-    id: 5,
-    title: 'GameEngine2D',
-    description: 'A lightweight 2D game engine with physics simulation and visual scripting capabilities.',
-    category: 'game',
-    techStack: ['C++', 'OpenGL', 'ImGui', 'Box2D'],
-    image: 'https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'Game Devs',
-    season: 'Season 2'
-  },
-  {
-    id: 6,
-    title: 'DesignSystem Pro',
-    description: 'Comprehensive design system with component library, design tokens, and documentation generator.',
-    category: 'design',
-    techStack: ['Figma', 'React', 'Storybook', 'Tailwind CSS'],
-    image: 'https://images.pexels.com/photos/1181280/pexels-photo-1181280.jpeg?auto=compress&cs=tinysrgb&w=600',
-    githubUrl: '#',
-    liveUrl: '#',
-    team: 'Design Masters',
+    title: 'Employee Management System',
+    description: 'Manage employees using C++ and JSON structure.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Muneeb', 'Amna', 'Nabeel', 'Abdullah'],
     season: 'Season 1'
   },
+  {
+    title: 'Hospital Management System',
+    description: 'Hospital record tracking using C++ and JSON.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Ayaan', 'Rubab', 'Jawad'],
+    season: 'Season 1'
+  },
+  {
+    title: 'Tic Tac Toe Game',
+    description: 'Classic Tic Tac Toe game using C++.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Muneeb', 'Ahmad', 'Moeez Raza'],
+    season: 'Season 1'
+  },
+  {
+    title: 'Online Shopping Platform',
+    description: 'Basic e-commerce prototype in C++.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Shoaib Ishaaq', 'Zain ul Abideen', 'Tauseef', 'Zeeshan'],
+    season: 'Season 1'
+  },
+
+  // 🟦 SEASON 2 PROJECTS
+  {
+    title: 'Color Detector',
+    description: 'Arduino-based color detection system.',
+    categories: ['dld'],
+    techStack: ['Arduino'],
+    image: '/dld-project-bg.jpg',
+    members: ['Fardeen', 'Muaz', 'Faizan', 'Mansoor'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Indoor Air Quality Monitoring system',
+    description: 'Tracks indoor air using Arduino sensors.',
+    categories: ['dld'],
+    techStack: ['Arduino'],
+    image: '/dld-project-bg.jpg',
+    members: ['Rehan Arshad', 'M. Faizan', 'Daniyal', 'Junaid', 'Moeez', 'Ishmal'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Homebase Automation System',
+    description: 'Smart home automation with Arduino.',
+    categories: ['dld'],
+    techStack: ['Arduino'],
+    image: '/dld-project-bg.jpg',
+    members: ['Rohan', 'Zahid', 'Zeeshan', 'Asadullah', 'Mustafa', 'Abdullah'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Smart Home',
+    description: 'Arduino smart home with environmental sensors.',
+    categories: ['dld'],
+    techStack: ['Arduino'],
+    image: '/dld-project-bg.jpg',
+    members: ['Usama', 'Awais', 'Ubaid', 'Asia', 'Hadia', 'Rimsha Nazir'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Anti Sleep Alarm for Drivers',
+    description: 'Driver alertness detection using Arduino.',
+    categories: ['dld'],
+    techStack: ['Arduino'],
+    image: '/dld-project-bg.jpg',
+    members: ['Wajid', 'Zahra', 'Mahnoor', 'Maham'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Attendance Management System',
+    description: 'Multi-module attendance system in GUI using OpenCV and MySQL.',
+    categories: ['oop', 'database', 'dld'],
+    techStack: ['C++', 'OpenCV', 'mySQL', 'GUI'],
+    image: '/oop-project-bg.jpg',
+    members: ['Ayaan', 'Muneeb', 'Amna', 'Robab', 'Jawad', 'Fabia'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Fir Fighting UGV',
+    description: 'Arduino-based unmanned fire-fighting vehicle.',
+    categories: ['oop', 'database', 'dld'],
+    techStack: ['Arduino', 'C++'],
+    image: '/oop-project-bg.jpg',
+    members: ['Uzair', 'Qasim', 'Fatima', 'Haroon', 'Amna', 'Adnan'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Weather App',
+    description: 'Weather tracking app using OpenWeather API.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON', 'OpenWeatherAPI'],
+    image: '/oop-project-bg.jpg',
+    members: ['Fardeen', 'Muaz', 'Faizan', 'Mansoor'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Hangman Game',
+    description: 'Terminal-based hangman game in C++.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Abdul Basit', 'Hassan Zahid', 'Abdur Rehman', 'Husnain Arshad', 'Saad Ali', 'Ali Raza'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Live Wallpaper',
+    description: 'Live wallpaper for Android in Java.',
+    categories: ['mobile'],
+    techStack: ['Java', 'Android Studio'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Ismail', 'Fatima', 'Ayesha', 'Bisma', 'Izza'],
+    season: 'Season 2'
+  },
+  {
+    title: 'Calculator App',
+    description: 'Basic calculator built with Android Studio.',
+    categories: ['mobile'],
+    techStack: ['Java', 'Android Studio'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Nofal', 'Haseeb', 'Shiza', 'Husnain'],
+    season: 'Season 2'
+  },
+  {
+    title: 'E-Banking App',
+    description: 'Digital banking interface on Android platform.',
+    categories: ['mobile'],
+    techStack: ['Java', 'Android Studio'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Muneeb Arshad', 'Rabia', 'Ramin Mudasser'],
+    season: 'Season 2'
+  },
+
+  // 🟥 SEASON 3 PROJECTS
+  {
+    title: 'ChatFusion',
+    description: 'Real-time chat app with AI integration.',
+    categories: ['web', 'ai'],
+    techStack: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
+    image: '/web-project-bg.jpg',
+    members: ['Mansoor', 'Muneeb', 'Ayaan', 'Jawad'],
+    season: 'Season 3'
+  },
+  {
+    title: 'Project Management System with ChatBot',
+    description: 'AI-powered project collaboration and task manager.',
+    categories: ['web', 'ai'],
+    techStack: ['React', 'Node.js', 'Firebase'],
+    image: '/web-project-bg.jpg',
+    members: ['Rimsha', 'Habiba', 'Natasha', 'Daniya'],
+    season: 'Season 3'
+  },
+  {
+    title: 'A&H Restraunt Website',
+    description: 'Restaurant website for online presence.',
+    categories: ['web'],
+    techStack: ['React'],
+    image: '/web-project-bg.jpg',
+    members: ['Amna Zahid', 'Hassan Raza', 'Ammar'],
+    season: 'Season 3'
+  },
+  {
+    title: 'Object Detection through Camera',
+    description: 'Camera-based AI object detection system.',
+    categories: ['ai', 'web'],
+    techStack: ['TensorFlow', 'React'],
+    image: '/web-project-bg.jpg',
+    members: ['Fardeen', 'Muaz', 'Faizan Khan', 'Huzaifa'],
+    season: 'Season 3'
+  },
+  {
+    title: 'AI Content Generator',
+    description: 'Generates written content using AI logic.',
+    categories: ['web'],
+    techStack: ['React'],
+    image: '/web-project-bg.jpg',
+    members: ['Zahid Riaz', 'Zeeshan', 'Rohan'],
+    season: 'Season 3'
+  },
+  {
+    title: 'Hotel Management System',
+    description: 'Room and guest record system in C++.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Jamshed', 'Ahsan', 'Azam', 'Talha'],
+    season: 'Season 3'
+  },
+  {
+    title: 'Stadium Management System',
+    description: 'C++ stadium event and booking manager.',
+    categories: ['oop'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Fateen ur Rehman', 'Ayesha', 'Fatima'],
+    season: 'Season 3'
+  },
+  {
+    title: 'Smart Mirror',
+    description: 'Mirror with digital display and sensors.',
+    categories: ['oop', 'database', 'dld'],
+    techStack: ['C++', 'JSON'],
+    image: '/oop-project-bg.jpg',
+    members: ['Mohsin'],
+    season: 'Season 3'
+  }
+
 ];
+
 
 export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchTerm, setSearchTerm] = useState('');
 
   const filteredProjects = projects.filter(project => {
-    const matchesCategory = selectedCategory === 'all' || project.category === selectedCategory;
+    const matchesCategory = selectedCategory === 'all' || project.categories.includes(selectedCategory);
     const matchesSearch = project.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          project.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          project.techStack.some(tech => tech.toLowerCase().includes(searchTerm.toLowerCase()));
@@ -197,64 +351,54 @@ export default function Projects() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredProjects.map((project, index) => (
               <motion.div
-                key={project.id}
+                key={index}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <Card className="h-full overflow-hidden group hover:shadow-lg transition-shadow border-border/50 hover:border-primary/50">
-                  <div className="aspect-video relative overflow-hidden">
+                <Card className="h-full bg-white/5 backdrop-blur-md rounded-xl overflow-hidden border border-white/10 hover:border-primary/40 transition-all">
+                  <div className="relative aspect-video">
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                    <div className="absolute bottom-4 left-4">
+                      <h3 className="text-white text-lg font-semibold">{project.title}</h3>
+                      <p className="text-white text-xs">
+                        {project.members.join(', ')}
+                      </p>
+                    </div>
                     <div className="absolute top-4 right-4">
-                      <Badge variant="secondary" className="bg-black/50 text-white">
+                      <Badge variant="secondary" className="bg-white/30 bg-gray-500 text-white">
                         {project.season}
                       </Badge>
                     </div>
                   </div>
-                  
-                  <CardHeader>
-                    <div className="flex items-start justify-between">
-                      <div>
-                        <CardTitle className="text-xl mb-2">{project.title}</CardTitle>
-                        <p className="text-sm text-muted-foreground mb-3">{project.team}</p>
-                      </div>
-                      <Badge variant="outline" className="ml-2">
-                        {categories.find(cat => cat.id === project.category)?.name}
-                      </Badge>
+
+                  <CardContent className="p-4">
+                    <div className="flex flex-wrap gap-2 mb-2">
+                      {project.categories.map((catId) => {
+                        const cat = categories.find(c => c.id === catId);
+                        return (
+                          <Badge key={catId} variant="outline">
+                            {cat?.name}
+                          </Badge>
+                        );
+                      })}
                     </div>
-                  </CardHeader>
-                  
-                  <CardContent>
-                    <p className="text-muted-foreground mb-4 line-clamp-2">
-                      {project.description}
-                    </p>
-                    
-                    <div className="flex flex-wrap gap-2 mb-4">
+                    <p className="text-muted-foreground text-sm line-clamp-3 mb-3">{project.description}</p>
+                    <div className="flex flex-wrap gap-1">
                       {project.techStack.map((tech) => (
                         <Badge key={tech} variant="secondary" className="text-xs">
                           {tech}
                         </Badge>
                       ))}
                     </div>
-                    
-                    {/* <div className="flex gap-3">
-                      <Button size="sm" variant="outline" className="flex-1">
-                        <Github className="h-4 w-4 mr-2" />
-                        Code
-                      </Button>
-                      <Button size="sm" className="flex-1">
-                        <ExternalLink className="h-4 w-4 mr-2" />
-                        Live Demo
-                      </Button>
-                    </div> */}
-
                   </CardContent>
                 </Card>
+
               </motion.div>
             ))}
           </div>
