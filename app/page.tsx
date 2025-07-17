@@ -26,21 +26,21 @@ const previousSeasons = [
     year: 'Fall 2023',
     projects: 45,
     highlight: 'Kicked off the first Code Clash with great response and participation.',
-    image: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600'
+    image: 'https://res.cloudinary.com/dvlftpinj/image/upload/v1752777412/1.jpg'
   },
   {
     season: 'Season 2',
     year: 'Spring 2024',
     projects: 78,
     highlight: 'Massive jump in creativity with cross-platform projects and new tech stacks.',
-    image: 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600'
+    image: 'https://res.cloudinary.com/dvlftpinj/image/upload/v1752778659/92.jpg'
   },
   {
     season: 'Season 3',
     year: 'Fall 2024',
     projects: 112,
     highlight: 'Record-breaking participation and energy throughout the event.',
-    image: 'https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=600'
+    image: '/season3.jpg'
   },
 ];
 

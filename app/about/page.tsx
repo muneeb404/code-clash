@@ -70,7 +70,7 @@ const timeline = [
     year: 'Spring 2024',
     season: 'Season 2',
     projects: 78,
-    participants: 200,
+    participants: '240+',
     highlight: 'A mind-blowing season that set new benchmarks for creativity and collaboration.',
     achievements: [
       'Record-breaking project quality and diversity',
@@ -82,7 +82,7 @@ const timeline = [
     year: 'Fall 2024',
     season: 'Season 3',
     projects: 112,
-    participants: 300,
+    participants: '300+',
     highlight: 'A solid continuation with more participants and better structure.',
     achievements: [
       'Highly organized with smooth execution',
@@ -93,7 +93,7 @@ const timeline = [
   {
     year: 'Spring 2025',
     season: 'Season 4',
-    projects: '105+',
+    projects: 213,
     participants: '400+',
     highlight: 'The most anticipated season – guaranteed to be the best one yet.',
     achievements: [
@@ -106,8 +106,8 @@ const timeline = [
 
 
 const stats = [
-  { icon: Users, label: 'Total Participants', value: '600+' },
-  { icon: Code, label: 'Projects Submitted', value: '235+' },
+  { icon: Users, label: 'Total Participants', value: '400+' },
+  { icon: Code, label: 'Projects Submitted', value: '210+' },
   { icon: Cpu, label: 'Tech Stacks', value: '15+' },
   { icon: TrendingUp, label: 'Growth Rate', value: '150%' }
 ];

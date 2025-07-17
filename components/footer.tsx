@@ -14,7 +14,7 @@ export function Footer() {
   ]
 
   return (
-    <footer className="bg-card border-t border-border">
+    <footer className="bg-card border-t border-border overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Stats Section - Hidden on mobile, visible on tablet+ */}
         <motion.div
@@ -181,9 +181,6 @@ export function Footer() {
                   <div className="w-8 h-8 lg:w-10 lg:h-10 flex flex-shrink-0 bg-muted rounded-lg  items-center justify-center mx-auto mb-3 lg:mb-4">
                     <Globe className="h-4 w-4 lg:h-5 lg:w-5 text-muted-foreground" />
                   </div>
-                  {/* <div className="text-sm lg:text-base font-semibold text-foreground mb-2">
-                    Department of Computer Science
-                  </div> */}
                   <div className="text-xs lg:text-sm text-muted-foreground leading-relaxed">
                     <b className="text-white">Department of Computer Science, </b>
                     Riphah International College
