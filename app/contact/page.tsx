@@ -24,13 +24,13 @@ const contactInfo = [
   {
     icon: Mail,
     title: 'Email',
-    details: 'codeclash@riphah.edu.pk',
+    details: 'codeclash.ric@gmail.com',
     subtitle: 'We\'ll respond within 24 hours'
   },
   {
     icon: Phone,
     title: 'Phone',
-    details: '+92 300 1234567',
+    details: '+92 304 4756144',
     subtitle: 'Available Mon-Fri, 9AM-5PM'
   },
   {
@@ -72,13 +72,33 @@ export default function Contact() {
     message: ''
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission here
-    console.log('Form submitted:', formData);
-    // Reset form
-    setFormData({ name: '', email: '', subject: '', message: '' });
+  
+    const payload = {
+      ...formData,
+      access_key: "bb6aef5e-b4b7-4fed-bdd1-a494672fafd3",
+      subject: `Code Clash Inquiry | ${formData.subject}`,
+    };
+  
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+  
+      if (res.ok) {
+        alert("Message sent successfully!");
+        setFormData({ name: "", email: "", subject: "", message: "" });
+      } else {
+        alert("Failed to send message. Try again.");
+      }
+    } catch (error) {
+      alert("Network error. Please check your connection.");
+    }
   };
+  
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -155,7 +175,21 @@ export default function Contact() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                  <form onSubmit={handleSubmit} className="space-y-4">
+                  <form
+                    onSubmit={handleSubmit}
+                    className="space-y-4"
+                    noValidate
+                  >
+                    {/* Web3Forms Hidden Fields */}
+                    <input
+                      type="hidden"
+                      name="access_key"
+                      value={"bb6aef5e-b4b7-4fed-bdd1-a494672fafd3"}
+                    />
+                    {/* <input type="hidden" name="redirect" value="https://codeclash.vercel.app/thank-you" /> */}
+                    <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
+
+                    {/* Name + Email */}
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div className="space-y-2">
                         <Label htmlFor="name">Name</Label>
@@ -181,6 +215,8 @@ export default function Contact() {
                         />
                       </div>
                     </div>
+
+                    {/* Subject */}
                     <div className="space-y-2">
                       <Label htmlFor="subject">Subject</Label>
                       <Input
@@ -192,6 +228,8 @@ export default function Contact() {
                         placeholder="What's this about?"
                       />
                     </div>
+
+                    {/* Message */}
                     <div className="space-y-2">
                       <Label htmlFor="message">Message</Label>
                       <Textarea
@@ -204,6 +242,8 @@ export default function Contact() {
                         rows={6}
                       />
                     </div>
+
+                    {/* Submit */}
                     <Button type="submit" className="w-full">
                       <Send className="mr-2 h-4 w-4" />
                       Send Message
@@ -228,9 +268,8 @@ export default function Contact() {
                 </CardHeader>
                 <CardContent className="p-0">
                   <div className="aspect-video h-64 w-full mx-auto rounded-lg overflow-hidden">
-                    {/* <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1762.7839555719456!2d74.24617883340488!3d31.47841270157298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190306779ba501%3A0x48ef1c9396c4da3f!2sRiphah%20International%20College%20-%20Thokar%20Campus-II!5e1!3m2!1sen!2s!4v1752445193183!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> */}
                     <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1762.7839555719456!2d74.24617883340488!3d31.47841270157298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190306779ba501%3A0x48ef1c9396c4da3f!2sRiphah%20International%20College%20-%20Thokar%20Campus-II!5e1!3m2!1sen!2s!4v1752445193183!5m2!1sen!2s"
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4427.8896693647275!2d74.24568012879203!3d31.473097748548515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919034a190c7019%3A0x80260aad57281c53!2sRiphah%20International%20College%2C%20Thokar%20Campus-I%2C%20Lahore!5e0!3m2!1sen!2s!4v1752840730541!5m2!1sen!2s"
                       width="100%"
                       height="100%"
                       style={{ border: 0 }}
@@ -249,10 +288,14 @@ export default function Contact() {
                         </p>
                       </div>
                     </div>
-                    <Button variant="outline" className="w-full">
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      View on Google Maps
-                    </Button>
+                    <a 
+                    href={`https://maps.app.goo.gl/vYV8Ta9E4v53eB4P7`}
+                    className='' >
+                      <Button variant="outline" className="w-full mt-5">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        View on Google Maps
+                      </Button>
+                    </a>
                   </div>
                 </CardContent>
               </Card>

@@ -48,7 +48,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12">
             {/* Company Info - Full width on mobile, spans more on desktop */}
             <motion.div
-              className="md:col-span-2 lg:col-span-5 space-y-4 lg:space-y-6"
+              className="md:col-span-2 lg:col-span-6 space-y-4 lg:space-y-6"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -86,7 +86,11 @@ export function Footer() {
                     </div>
                     <div>
                       <div className="text-xs lg:text-sm font-semibold text-foreground">Call Us</div>
-                      <div className="text-xs lg:text-sm text-muted-foreground">+92 XXX XXXXXXX</div>
+                      <div className="text-xs lg:text-sm text-muted-foreground">
+                        <a href="tel:+923044756144">
+                        +92 304 4756144
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -97,7 +101,11 @@ export function Footer() {
                     </div>
                     <div>
                       <div className="text-xs lg:text-sm font-semibold text-foreground">Email Us</div>
-                      <div className="text-xs lg:text-sm text-muted-foreground">codeclash@gmail.com</div>
+                      <div className="text-xs lg:text-sm text-muted-foreground">
+                        <a href="mailto:codeclash.ric@gmail.com">
+                        codeclash.ric@gmail.com
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -130,7 +138,7 @@ export function Footer() {
 
             {/* Event Information */}
             <motion.div
-              className="md:col-span-2 lg:col-span-3 space-y-4 lg:space-y-6"
+              className="md:col-span-2 lg:col-span-4 space-y-4 lg:space-y-6"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -162,32 +170,6 @@ export function Footer() {
                       </div>
                       {/* <div className="text-xs lg:text-sm text-muted-foreground">Thokar Campus</div> */}
                     </div>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Organization Info */}
-            <motion.div
-              className="lg:col-span-2 space-y-4 lg:space-y-6"
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-            >
-              <h3 className="text-base lg:text-lg font-semibold text-foreground">Organization</h3>
-              <div className="bg-muted/50 rounded-lg lg:rounded-xl p-4 lg:p-6 border border-border">
-                <div className="text-center flex flex-col">
-                  <div className="w-8 h-8 lg:w-10 lg:h-10 flex flex-shrink-0 bg-muted rounded-lg  items-center justify-center mx-auto mb-3 lg:mb-4">
-                    <Globe className="h-4 w-4 lg:h-5 lg:w-5 text-muted-foreground" />
-                  </div>
-                  <div className="text-xs lg:text-sm text-muted-foreground leading-relaxed">
-                    <b className="text-white">Department of Computer Science, </b>
-                    Riphah International College
-                    <br />
-                    Thokar Campus
-                    <br />
-                    Lahore, Pakistan
                   </div>
                 </div>
               </div>
