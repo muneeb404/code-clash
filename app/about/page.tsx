@@ -18,88 +18,54 @@ import {
 } from 'lucide-react';
 import { ParticleBackground } from '@/components/particle-background';
 
-// const timeline = [
-//   {
-//     year: '2022',
-//     season: 'Season 1',
-//     projects: 45,
-//     participants: 120,
-//     highlight: 'Inaugural season with focus on web development',
-//     achievements: ['First Code Clash launch', 'Partnership with tech companies', 'Student mentorship program']
-//   },
-//   {
-//     year: '2023',
-//     season: 'Season 2',
-//     projects: 78,
-//     participants: 200,
-//     highlight: 'Introduction of AI/ML and mobile app categories',
-//     achievements: ['AI/ML category added', 'Industry expert judging panel', 'Increased prize pool']
-//   },
-//   {
-//     year: '2024',
-//     season: 'Season 3',
-//     projects: 112,
-//     participants: 300,
-//     highlight: 'Record-breaking participation with international recognition',
-//     achievements: ['International participation', 'Live streaming event', 'Alumni network expansion']
-//   },
-//   {
-//     year: '2025',
-//     season: 'Season 4',
-//     projects: 'TBD',
-//     participants: 'Expected 400+',
-//     highlight: 'Biggest season yet with enhanced virtual participation',
-//     achievements: ['Hybrid event format', 'Enhanced virtual experience', 'New partnership opportunities']
-//   }
-// ];
 
 const timeline = [
   {
-    year: 'Fall 2023',
-    season: 'Season 1',
+    year: "Fall 2023",
+    season: "Season 1",
     projects: 45,
     participants: 120,
-    highlight: 'The official launch of Code Clash – a humble start with great energy.',
+    highlight: "The official launch of Code Clash – a humble start with great energy.",
     achievements: [
-      'First ever Code Clash successfully held',
-      'Focused on web development projects',
-      'Strong student engagement and feedback'
+      "First ever Code Clash successfully held",
+      "Focused on web development projects",
+      "Strong student engagement and feedback"
     ]
   },
   {
-    year: 'Spring 2024',
-    season: 'Season 2',
+    year: "Spring 2024",
+    season: "Season 2",
     projects: 78,
-    participants: '240+',
-    highlight: 'A mind-blowing season that set new benchmarks for creativity and collaboration.',
+    participants: "240+",
+    highlight: "A mind-blowing season that set new benchmarks for creativity and collaboration.",
     achievements: [
-      'Record-breaking project quality and diversity',
-      'Incredible student response and participation',
-      'Guest talks and workshops elevated the experience'
+      "Record-breaking project quality and diversity",
+      "Incredible student response and participation",
+      "Guest talks and workshops elevated the experience"
     ]
   },
   {
-    year: 'Fall 2024',
-    season: 'Season 3',
+    year: "Fall 2024",
+    season: "Season 3",
     projects: 112,
-    participants: '300+',
-    highlight: 'A solid continuation with more participants and better structure.',
+    participants: "300+",
+    highlight: "A solid continuation with more participants and better structure.",
     achievements: [
-      'Highly organized with smooth execution',
-      'Expanded project categories including mobile apps',
-      'Great support from organizing team and faculty'
+      "Highly organized with smooth execution",
+      "Expanded project categories including mobile apps",
+      "Great support from organizing team and faculty"
     ]
   },
   {
-    year: 'Spring 2025',
-    season: 'Season 4',
+    year: "Spring 2025",
+    season: "Season 4",
     projects: 213,
-    participants: '400+',
-    highlight: 'The most anticipated season – guaranteed to be the best one yet.',
+    participants: "400+",
+    highlight: "The most anticipated season – guaranteed to be the best one yet.",
     achievements: [
-      'Improved event format and user experience',
-      'More outreach across departments',
-      'High energy, bigger team, and solid execution'
+      "Improved event format and user experience",
+      "More outreach across departments",
+      "High energy, bigger team, and solid execution"
     ]
   }
 ];

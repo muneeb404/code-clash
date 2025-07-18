@@ -19,6 +19,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import { ParticleBackground } from '@/components/particle-background';
+import Image from 'next/image';
 
 const contactInfo = [
   {
@@ -332,7 +333,7 @@ export default function Contact() {
                 <Card className="text-center border-border/50 hover:border-primary/50 transition-colors">
                   <CardContent className="p-6">
                     <div className="w-24 h-24 mx-auto mb-4 rounded-full overflow-hidden">
-                      <img
+                      <Image
                         src={contact.image}
                         alt={contact.name}
                         className="w-full h-full object-cover"
