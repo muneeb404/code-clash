@@ -1,26 +1,81 @@
 const mediaItems = [
-    // Season 2 (9 to 93)
-    ...Array.from({ length: 85 }, (_, i) => {
-      const num = i + 9; // Start from 9
-      return {
-        type: 'image',
-        url: `https://res.cloudinary.com/dvlftpinj/image/upload/v1752778659/${num}.jpg`,
-        thumbnail: `https://res.cloudinary.com/dvlftpinj/image/upload/v1752778659/${num}.jpg`,
-        category: 'season2',
-      };
-    }),
+  // Season 3 (38 to 71)
+  { type: 'image', url: '/CC-Season3/38.jpg', thumbnail: '/CC-Season3/38.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/39.jpg', thumbnail: '/CC-Season3/39.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/40.jpg', thumbnail: '/CC-Season3/40.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/41.jpg', thumbnail: '/CC-Season3/41.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/42.jpg', thumbnail: '/CC-Season3/42.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/43.jpg', thumbnail: '/CC-Season3/43.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/44.jpg', thumbnail: '/CC-Season3/44.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/45.jpg', thumbnail: '/CC-Season3/45.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/46.jpg', thumbnail: '/CC-Season3/46.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/47.jpg', thumbnail: '/CC-Season3/47.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/48.jpg', thumbnail: '/CC-Season3/48.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/49.jpg', thumbnail: '/CC-Season3/49.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/50.jpg', thumbnail: '/CC-Season3/50.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/51.jpg', thumbnail: '/CC-Season3/51.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/52.jpg', thumbnail: '/CC-Season3/52.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/53.jpg', thumbnail: '/CC-Season3/53.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/54.jpg', thumbnail: '/CC-Season3/54.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/55.jpg', thumbnail: '/CC-Season3/55.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/56.jpg', thumbnail: '/CC-Season3/56.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/57.jpg', thumbnail: '/CC-Season3/57.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/58.jpg', thumbnail: '/CC-Season3/58.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/59.jpg', thumbnail: '/CC-Season3/59.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/60.jpg', thumbnail: '/CC-Season3/60.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/61.jpg', thumbnail: '/CC-Season3/61.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/62.jpg', thumbnail: '/CC-Season3/62.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/63.jpg', thumbnail: '/CC-Season3/63.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/64.jpg', thumbnail: '/CC-Season3/64.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/65.jpg', thumbnail: '/CC-Season3/65.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/66.jpg', thumbnail: '/CC-Season3/66.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/67.jpg', thumbnail: '/CC-Season3/67.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/68.jpg', thumbnail: '/CC-Season3/68.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/69.jpg', thumbnail: '/CC-Season3/69.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/70.jpg', thumbnail: '/CC-Season3/70.jpg', category: 'season3' },
+  { type: 'image', url: '/CC-Season3/71.jpg', thumbnail: '/CC-Season3/71.jpg', category: 'season3' },
+
   
-    // Season 1 (1 to 8)
-    ...Array.from({ length: 8 }, (_, i) => {
-      const num = i + 1;
-      return {
-        type: 'image',
-        url: `https://res.cloudinary.com/dvlftpinj/image/upload/v1752777412/${num}.jpg`,
-        thumbnail: `https://res.cloudinary.com/dvlftpinj/image/upload/v1752777412/${num}.jpg`,
-        category: 'season1',
-      };
-    }),
-  ];
+  // Season 2 (9 to 45)
+  { type: 'image', url: '/CC-Season2/9.jpg', thumbnail: '/CC-Season2/9.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/10.jpg', thumbnail: '/CC-Season2/10.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/11.jpg', thumbnail: '/CC-Season2/11.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/12.jpg', thumbnail: '/CC-Season2/12.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/13.jpg', thumbnail: '/CC-Season2/13.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/14.jpg', thumbnail: '/CC-Season2/14.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/15.jpg', thumbnail: '/CC-Season2/15.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/16.jpg', thumbnail: '/CC-Season2/16.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/17.jpg', thumbnail: '/CC-Season2/17.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/18.jpg', thumbnail: '/CC-Season2/18.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/19.jpg', thumbnail: '/CC-Season2/19.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/20.jpg', thumbnail: '/CC-Season2/20.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/21.jpg', thumbnail: '/CC-Season2/21.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/22.jpg', thumbnail: '/CC-Season2/22.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/23.jpg', thumbnail: '/CC-Season2/23.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/24.jpg', thumbnail: '/CC-Season2/24.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/25.jpg', thumbnail: '/CC-Season2/25.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/26.jpg', thumbnail: '/CC-Season2/26.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/27.jpg', thumbnail: '/CC-Season2/27.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/28.jpg', thumbnail: '/CC-Season2/28.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/29.jpg', thumbnail: '/CC-Season2/29.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/30.jpg', thumbnail: '/CC-Season2/30.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/31.jpg', thumbnail: '/CC-Season2/31.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/32.jpg', thumbnail: '/CC-Season2/32.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/33.png', thumbnail: '/CC-Season2/33.png', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/34.jpg', thumbnail: '/CC-Season2/34.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/35.jpg', thumbnail: '/CC-Season2/35.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/36.jpg', thumbnail: '/CC-Season2/36.jpg', category: 'season2' },
+  { type: 'image', url: '/CC-Season2/37.jpg', thumbnail: '/CC-Season2/37.jpg', category: 'season2' },
+
+  // Season 1 (1 to 8)
+  { type: 'image', url: '/CC-Season1/1.jpg', thumbnail: '/CC-Season1/1.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/2.jpg', thumbnail: '/CC-Season1/2.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/3.jpg', thumbnail: '/CC-Season1/3.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/4.jpg', thumbnail: '/CC-Season1/4.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/5.jpg', thumbnail: '/CC-Season1/5.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/6.jpg', thumbnail: '/CC-Season1/6.jpg', category: 'season1' },
+  { type: 'image', url: '/CC-Season1/7.jpg', thumbnail: '/CC-Season1/7.jpg', category: 'season1' },
   
-  export default mediaItems;
-  
+];
+
+export default mediaItems;
