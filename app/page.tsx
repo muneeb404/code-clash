@@ -26,7 +26,7 @@ const previousSeasons = [
     year: 'Fall 2023',
     projects: 45,
     highlight: 'Kicked off the first Code Clash with great response and participation.',
-    image: '/CC-Season1/1.jpg'
+    image: '/CC-Season1/1.JPG'
   },
   {
     season: 'Season 2',
