@@ -33,7 +33,7 @@ const previousSeasons = [
     year: 'Spring 2024',
     projects: 78,
     highlight: 'Massive jump in creativity with cross-platform projects and new tech stacks.',
-    image: '/CC-Season2/33.png'
+    image: '/CC-Season2/35.JPG'
   },
   {
     season: 'Season 3',
