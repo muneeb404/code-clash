@@ -58,12 +58,58 @@ const teamMembers = [
     skills: ['Event Planning', 'Project Management', 'Communication']
   },
 
+  
+  {
+    id: 1,
+    name: 'Ahmad Abdullah',
+    role: 'Head Organizer',
+    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
+    image: "/CC-Team/AhmadAbdullah.jpg",
+    // phone: '+923367408010',
+    // email: 'tallatfatima786@gmail.com',
+    skills: ['Event Planning', 'Project Management', 'Communication']
+  },
+
+  {
+    id: 1,
+    name: 'Usman Azam',
+    role: 'Organizer',
+    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
+    image: "/CC-Team/Usman.jpg",
+    phone: '+923475166191',
+    email: 'uazam1105@gmail.com',
+    skills: ['Event Planning', 'Project Management', 'Communication']
+  },
+
+  {
+    id: 1,
+    name: 'Rimsha Arshad',
+    role: 'Organizer',
+    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
+    image: "/CC-Team/Rimsha.jpg",
+    // phone: '+923475166191',
+    email: 'rimarshad1@gmail.com',
+    skills: ['Event Planning', 'Project Management', 'Communication']
+  },
+
+  {
+    id: 1,
+    name: 'M. Mohsin Siddiqui',
+    role: 'Organizer',
+    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
+    image: "/CC-Team/Mohsin.jpg",
+    linkedin: 'https://www.linkedin.com/in/mohsinnsiddiqui26/',
+    phone: '+923224179264',
+    email: 'mohsinsiddiqui2690@gmail.com',
+    skills: ['Event Planning', 'Project Management', 'Communication']
+  },
+
   {
     id: 1,
     name: 'M. Fardeen Hashmi',
     role: 'Organizer',
     bio: 'Event management expert with experience in organizing large-scale tech conferences.',
-    image: "/CC-Team/Fardeen.webp",
+    image: "/CC-Team/Fardeen.jpg",
     // github: 'https://github.com',
     // linkedin: 'https://linkedin.com',
     phone: '+923249005300',
@@ -110,28 +156,6 @@ const teamMembers = [
 
   {
     id: 1,
-    name: 'Usman Azam',
-    role: 'Organizer',
-    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
-    image: "/CC-Team/Usman.jpg",
-    phone: '+923475166191',
-    email: 'uazam1105@gmail.com',
-    skills: ['Event Planning', 'Project Management', 'Communication']
-  },
-
-  {
-    id: 1,
-    name: 'Rimsha Arshad',
-    role: 'Organizer',
-    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
-    image: "/CC-Team/Rimsha.jpg",
-    // phone: '+923475166191',
-    email: 'rimarshad1@gmail.com',
-    skills: ['Event Planning', 'Project Management', 'Communication']
-  },
-
-  {
-    id: 1,
     name: 'M. Faizan Khan',
     role: 'Organizer',
     bio: 'Event management expert with experience in organizing large-scale tech conferences.',
@@ -157,18 +181,6 @@ const teamMembers = [
 
   {
     id: 1,
-    name: 'Zeeshan Qadir',
-    role: 'Organizer',
-    bio: 'Event management expert with experience in organizing large-scale tech conferences.',
-    image: "/CC-Team/Zeeshan.jpg",
-    linkedin: 'https://www.linkedin.com/in/zeeshan-qadir/',
-    phone: '+923090161351',
-    email: 'zeeshanqadir278@gmail.com',
-    skills: ['Event Planning', 'Project Management', 'Communication']
-  },
-
-  {
-    id: 1,
     name: 'Rohan Yousuf',
     role: 'Organizer',
     bio: 'Event management expert with experience in organizing large-scale tech conferences.',
@@ -181,13 +193,13 @@ const teamMembers = [
 
   {
     id: 1,
-    name: 'M. Mohsin Siddiqui',
+    name: 'Zeeshan Qadir',
     role: 'Organizer',
     bio: 'Event management expert with experience in organizing large-scale tech conferences.',
-    image: "/CC-Team/Mohsin.jpg",
-    linkedin: 'https://www.linkedin.com/in/mohsinnsiddiqui26/',
-    phone: '+923224179264',
-    email: 'mohsinsiddiqui2690@gmail.com',
+    image: "/CC-Team/Zeeshan.jpg",
+    linkedin: 'https://www.linkedin.com/in/zeeshan-qadir/',
+    phone: '+923090161351',
+    email: 'zeeshanqadir278@gmail.com',
     skills: ['Event Planning', 'Project Management', 'Communication']
   },
 

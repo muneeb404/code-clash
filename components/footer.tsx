@@ -7,7 +7,7 @@ import logo from "@/public/CC-Logo.png"
 
 export function Footer() {
   const stats = [
-    { icon: PartyPopper, label: "All Season Participants", value: "2,000+" },
+    { icon: PartyPopper, label: "All Season Participants", value: "1,500+" },
     { icon: Cpu, label: "Tech Stacks", value: "15+" },
     { icon: Cake, label: "Seasons Celebrated", value: "4" },
     { icon: Users, label: "Community Reached", value: "5,000+" },

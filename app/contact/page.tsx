@@ -36,7 +36,7 @@ const contactInfo = [
   },
   {
     icon: MapPin,
-    title: 'Location',
+    title: 'Campus Location',
     details: 'Riphah International College',
     subtitle: 'Thokar Campus, Lahore'
   },
@@ -336,6 +336,8 @@ export default function Contact() {
                       <Image
                         src={contact.image}
                         alt={contact.name}
+                        width={96}
+                        height={96}
                         className="w-full h-full object-cover"
                       />
                     </div>
