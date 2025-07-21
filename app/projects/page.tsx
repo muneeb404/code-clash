@@ -255,8 +255,117 @@ const projects = [
     image: '/oop-project-bg.jpg',
     members: ['Mohsin'],
     season: 'Season 3'
-  }
+  },
 
+   // 🟩 SEASON 4 PROJECTS
+  {
+    title: 'Insitute Management System',
+    description: 'A web platform to streamline institute operations and records.',
+    categories: ['web'],
+    techStack: ['React', 'Node.js', 'MongoDB'],
+    image: '/web-project-bg.jpg',
+    members: ['Mohsin'],
+    season: 'Season 4'
+  },
+  {
+    title: 'E-Commerce Website',
+    description: 'An online shopping website with user-friendly interface.',
+    categories: ['web'],
+    techStack: ['React'],
+    image: '/web-project-bg.jpg',
+    members: ['Ali Zain', 'Musa','Umer','Abdullah'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Creators App',
+    description: 'A mobile app for content creators to manage their work.',
+    categories: ['mobile'],
+    techStack: ['React Native', 'Android'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Hadiya', 'Suneela', 'Areeba', 'Mahnoor'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Smart Health Access',
+    description: 'Healthcare app offering quick access to services and info.',
+    categories: ['mobile'],
+    techStack: ['React Native', 'Android'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Aina Jamil', 'Amna Zahid', 'Laiba', 'Barira'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Home Service App',
+    description: 'Book electricians, plumbers, and more with one tap.',
+    categories: ['mobile'],
+    techStack: ['React Native', 'Android'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Usama', 'Awais', 'Wajid', 'Ubaid'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Alarm Clock App',
+    description: 'Customizable alarm clock app with task-based dismissing.',
+    categories: ['mobile'],
+    techStack: ['React Native', 'Android'],
+    image: '/mobile-project-bg.jpg',
+    members: ['Asadullah', 'Kamran', 'Hammad'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Multiplatform Game',
+    description: 'A multiplayer game with real-time cross-platform gameplay.',
+    categories: ['game'],
+    techStack: ['Unity', 'C#'],
+    image: '/game-project-bg.jpg',
+    members: ['Natasha', 'Rimshah', 'Daniya', 'Umme Habiba'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Memory Card Game',
+    description: 'A fun card-flip memory game for all ages.',
+    categories: ['game', 'mobile'],
+    techStack: ['Unity', 'C#', 'React Native'],
+    image: '/game-project-bg.jpg',
+    members: ['Shehroz', 'Subhan', 'Sameer', 'Shahzaib'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Dream Architecture Simulator',
+    description: 'Design your dream home with interactive tools.',
+    categories: ['game'],
+    techStack: ['Unity', 'C#'],
+    image: '/game-project-bg.jpg',
+    members: ['Hadiya', 'Suneela', 'Areeba', 'Mahnoor'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Uncle James Last Harvest',
+    description: 'A farming simulation game with engaging storyline.',
+    categories: ['game'],
+    techStack: ['Unity', 'C#'],
+    image: '/game-project-bg.jpg',
+    members: ['Usama', 'Awais', 'Wajid', 'Ubaid'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Angry Bird Game',
+    description: 'Classic bird-shooting mechanics in a new form.',
+    categories: ['game'],
+    techStack: ['Unity', 'C#'],
+    image: '/game-project-bg.jpg',
+    members: ['Rehan', 'Faizan', 'Danial', 'Jawad'],
+    season: 'Season 4'
+  },
+  {
+    title: 'Snipper Shooter Game',
+    description: 'Sniper shooting action with realistic gameplay.',
+    categories: ['game'],
+    techStack: ['Unity', 'C#'],
+    image: '/game-project-bg.jpg',
+    members: ['Hassan Zahid', 'Abdul Basit', 'Ahmed', 'Jawad'],
+    season: 'Season 4'
+  },
 ];
 
 
