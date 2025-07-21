@@ -121,18 +121,23 @@ export default function Home() {
               <CountdownTimer />
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-8">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground w-full sm:w-auto">
-                  <Link href="/projects">Explore Projects</Link>
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="border-blue-400 text-blue-100 hover:bg-blue-400/10 bg-transparent w-full sm:w-auto"
-                >
-                  <Play className="mr-2 h-4 w-4" />
-                  <Link href="/gallery">Watch Highlights</Link>
-                </Button>
+                <Link href="/projects">
+                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground w-full sm:w-auto">
+                    Explore Projects
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
+                </Link>
+
+                <Link href="/gallery">
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="border-blue-400 text-blue-100 hover:bg-blue-400/10 bg-transparent w-full sm:w-auto"
+                    >
+                    <Play className="mr-2 h-4 w-4" />
+                    Watch Highlights
+                  </Button>
+                </Link>
               </div>
             </motion.div>
 
@@ -293,10 +298,12 @@ export default function Home() {
             Join us at Code Clash Season 4 to explore innovative student projects and celebrate tech creativity!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50">
-                <Link href="/projects">See Projects</Link>
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
+              <Link href="/projects">
+                <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50">
+                  See Projects
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </Link>
               <Link href="/about">
                 <Button size="lg" variant="outline" className="max-sm:w-full border-blue-300 text-blue-100 hover:bg-blue-100/10">
                   Learn More

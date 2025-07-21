@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Github, Linkedin, Mail, Users, Heart, Code, Phone } from 'lucide-react';
+import { Github, Linkedin, Instagram,  Mail, Users, Heart, Code, Phone } from 'lucide-react';
 import { ParticleBackground } from '@/components/particle-background';
 import Fardeen from "../../public/CC-Team/Fardeen.jpg"
 import Image from 'next/image';
@@ -111,7 +111,8 @@ const teamMembers = [
     bio: 'Event management expert with experience in organizing large-scale tech conferences.',
     image: "/CC-Team/Fardeen.jpg",
     // github: 'https://github.com',
-    // linkedin: 'https://linkedin.com',
+    linkedin: 'https://www.linkedin.com/in/mohammad-fardeen-hashmi-5b765a254/',
+    instagram: 'https://www.instagram.com/rift_graphics',
     phone: '+923249005300',
     email: 'mohammadfardeenhashmi@gmail.com',
     skills: ['Event Planning', 'Project Management', 'Communication']
@@ -138,6 +139,7 @@ const teamMembers = [
     image: "/CC-Team/Mansoor.jpg",
     // github: 'https://github.com',
     // linkedin: 'https://linkedin.com',
+    instagram: 'https://www.instagram.com/mansoor.al4m',
     phone: '+923265958238',
     email: 'alampatosh@gmail.com',
     skills: ['Event Planning', 'Project Management', 'Communication']
@@ -232,41 +234,6 @@ export default function Team() {
         </div>
       </section>
 
-      {/* Team Stats */}
-      {/* <section className="py-16 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="space-y-2"
-            >
-              <div className="text-4xl font-bold text-primary">14</div>
-              <div className="text-muted-foreground">Team Members</div>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="space-y-2"
-            >
-              <div className="text-4xl font-bold text-primary">4</div>
-              <div className="text-muted-foreground">Years Experience</div>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="space-y-2"
-            >
-              <div className="text-4xl font-bold text-primary">600+</div>
-              <div className="text-muted-foreground">Students Impacted</div>
-            </motion.div>
-          </div>
-        </div>
-      </section> */}
-
       {/* Team Members Grid */}
       <section className="py-20 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -304,6 +271,13 @@ export default function Team() {
                         <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
                           <Button size="sm" variant="secondary" className="h-8 w-8 p-0 rounded-full bg-white/95 hover:bg-white shadow-md">
                             <Linkedin className="h-4 w-4 text-primary" />
+                          </Button>
+                        </a>
+                      )}
+                      {member.instagram && (
+                        <a href={member.instagram} target="_blank" rel="noopener noreferrer">
+                          <Button size="sm" variant="secondary" className="h-8 w-8 p-0 rounded-full bg-white/95 hover:bg-white shadow-md">
+                            <Instagram className="h-4 w-4 text-primary" />
                           </Button>
                         </a>
                       )}

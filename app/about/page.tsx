@@ -72,8 +72,8 @@ const timeline = [
 
 
 const stats = [
-  { icon: Users, label: 'Total Participants', value: '400+' },
-  { icon: Code, label: 'Projects Submitted', value: '210+' },
+  { icon: Users, label: 'Total Participants', value: '1500+' },
+  { icon: Code, label: 'Projects Submitted', value: '500+' },
   { icon: Cpu, label: 'Tech Stacks', value: '15+' },
   { icon: TrendingUp, label: 'Growth Rate', value: '150%' }
 ];

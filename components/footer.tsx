@@ -188,16 +188,8 @@ export function Footer() {
           <div className="flex flex-col space-y-4 md:space-y-0 md:flex-row md:justify-between md:items-center">
             <div className="flex flex-col space-y-2 md:space-y-0 md:flex-row md:items-center md:space-x-6">
               <p className="text-xs lg:text-sm text-muted-foreground">
-                © 2025 Code Clash Season 4. All rights reserved.
+                © 2025 Code Clash. All rights reserved.
               </p>
-              <div className="flex space-x-4 text-xs lg:text-sm">
-                <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Privacy Policy
-                </Link>
-                <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Terms of Service
-                </Link>
-              </div>
             </div>
             <p className="text-xs lg:text-sm text-muted-foreground flex items-center">
               Made with <span className="text-red-500 mx-1 animate-pulse">❤️</span> by Department of Computer Science

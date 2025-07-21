@@ -21,6 +21,7 @@ import {
   Mail,
   MessageCircle
 } from 'lucide-react';
+import Link from 'next/link';
 
 const faqCategories = [
   {
@@ -203,10 +204,12 @@ export default function FAQs() {
               Reach out to us and we'll get back to you as soon as possible.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90">
-                <Mail className="mr-2 h-4 w-4" />
-                Contact Us
-              </Button>
+              <Link href="/contact">
+                <Button size="lg" className="bg-primary hover:bg-primary/90">
+                  <Mail className="mr-2 h-4 w-4" />
+                  Contact Us
+                </Button>
+              </Link>
             </div>
           </motion.div>
         </div>
