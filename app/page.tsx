@@ -118,7 +118,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <CountdownTimer />
+              {/* <CountdownTimer /> */}
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-8">
                 <Link href="/projects">
